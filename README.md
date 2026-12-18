@@ -82,7 +82,7 @@ DSA-Practice/
 - [x] Problem 5 – Longest Palindromic Substring
 - [x] Problem 6 – Zigzag Conversion
 - [x] Problem 7 – Reverse Integer
-- [ ] Problem 8 – String to Integer (atoi)
+ - [x] Problem 8 – String to Integer (atoi)
 
 ## Author
 
