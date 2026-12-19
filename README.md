@@ -2,7 +2,7 @@
 
 A structured collection of Data Structures and Algorithms (DSA) problems solved using **Java and Python**, primarily from LeetCode.
 
-This repository documents my problem-solving journey, improves my programming fundamentals, and helps me prepare for technical interviews and coding assessments.
+This repository documents my problem-solving journey, strengthens my programming fundamentals, and helps me prepare for technical interviews and coding assessments.
 
 ## Repository Structure
 
@@ -16,7 +16,9 @@ DSA-Practice/
 │   ├── MedianOfTwoSortedArrays.java
 │   ├── LongestPalindromicSubstring.java
 │   ├── ZigzagConversion.java
-│   └── ReverseInteger.java
+│   ├── ReverseInteger.java
+│   ├── StringToIntegerAtoi.java
+│   └── PalindromeNumber.java
 │
 ├── Python/
 │   ├── two_sum.py
@@ -29,7 +31,7 @@ DSA-Practice/
 └── README.md
 ```
 
-## LeetCode Problems (1–7)
+## LeetCode Problems (1–9)
 
 | No. | Problem | Difficulty | Main Approach |
 |---|---|---|---|
@@ -40,6 +42,8 @@ DSA-Practice/
 | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Expand Around Center |
 | 6 | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | Medium | Row-by-Row Simulation |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Digit Extraction & Overflow Check |
+| 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | String Parsing & Overflow Check |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse Half of Integer |
 
 ## Problem-wise Complexity Analysis
 
@@ -52,6 +56,8 @@ DSA-Practice/
 | 5 | Longest Palindromic Substring | O(n²) | O(1) |
 | 6 | Zigzag Conversion | O(n) | O(n) |
 | 7 | Reverse Integer | O(log₁₀ n) | O(1) |
+| 8 | String to Integer (atoi) | O(n) | O(1) |
+| 9 | Palindrome Number | O(log₁₀ n) | O(1) |
 
 *Note: Complexity values describe the approaches implemented in this repository. For Problem 3, k represents the character-set size.*
 
@@ -82,7 +88,9 @@ DSA-Practice/
 - [x] Problem 5 – Longest Palindromic Substring
 - [x] Problem 6 – Zigzag Conversion
 - [x] Problem 7 – Reverse Integer
- - [x] Problem 8 – String to Integer (atoi)
+- [x] Problem 8 – String to Integer (atoi)
+- [x] Problem 9 – Palindrome Number
+- [ ] Problem 10 – Regular Expression Matching
 
 ## Author
 
