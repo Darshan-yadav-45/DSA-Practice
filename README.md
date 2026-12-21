@@ -44,6 +44,7 @@ DSA-Practice/
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | Digit Extraction & Overflow Check |
 | 8 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | String Parsing & Overflow Check |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Reverse Half of Integer |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | Dynamic Programming |
 
 ## Problem-wise Complexity Analysis
 
@@ -58,6 +59,7 @@ DSA-Practice/
 | 7 | Reverse Integer | O(log₁₀ n) | O(1) |
 | 8 | String to Integer (atoi) | O(n) | O(1) |
 | 9 | Palindrome Number | O(log₁₀ n) | O(1) |
+
 
 *Note: Complexity values describe the approaches implemented in this repository. For Problem 3, k represents the character-set size.*
 
@@ -90,7 +92,8 @@ DSA-Practice/
 - [x] Problem 7 – Reverse Integer
 - [x] Problem 8 – String to Integer (atoi)
 - [x] Problem 9 – Palindrome Number
-- [ ] Problem 10 – Regular Expression Matching
+- [ ] - [x] Problem 10 – Regular Expression Matching
+
 
 ## Author
 
